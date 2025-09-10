@@ -1,0 +1,13 @@
+# Compilação C
+*.o
+*.obj
+*.exe
+*.out
+*.a
+*.so
+*.dll
+
+# Diretórios comuns de build
+/build/
+/bin/
+/dist/
