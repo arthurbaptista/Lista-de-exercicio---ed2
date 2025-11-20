@@ -1,0 +1,33 @@
+# Compiled object files
+*.o
+*.out
+*.exe
+
+# Build folders
+/build/
+/bin/
+/target/
+
+# IDE specific files
+.vscode/
+.idea/
+*.code-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# C/C++ generated files
+*.gch
+*.pch
+
+# Backup files
+*~
+*.bak
